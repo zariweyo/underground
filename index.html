@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#101c33" />
+  <meta name="description" content="Explore London's Underground one line at a time." />
+  <title>Underground — London lines</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="lines.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="roundel" aria-hidden="true"><span></span></div><div><h1>Underground</h1><p>London · Explore the lines</p></div></div>
+    <button id="reset" class="icon-button" title="Reset positions" aria-label="Reset line positions">↺</button>
+  </header>
+  <main>
+    <div class="intro"><div><p class="eyebrow">THE NETWORK, YOUR WAY</p><h2>Every line.<br><em>Your direction.</em></h2><p>Swipe any route left or right. Every line moves independently.</p></div><div class="gesture" aria-hidden="true">← ↔ →</div></div>
+    <div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find a station or line" autocomplete="off" aria-label="Find a station or line" /></label><span id="counter" aria-live="polite"></span></div>
+    <section id="lines" class="lines" aria-label="London Underground lines"></section>
+    <p class="note">Illustrative linear routes for exploring. Some routes have branches; this is not a journey planner or live service-status tool. Not affiliated with Transport for London.</p>
+  </main>
+  <dialog id="station-dialog"><div class="dialog-body"><button id="close-dialog" class="close" aria-label="Close station details">×</button><p class="eyebrow">STATION</p><h2 id="station-name"></h2><p id="station-lines"></p><a id="station-link" target="_blank" rel="noopener noreferrer">Find on TfL ↗</a></div></dialog>
+</body>
+</html>
